@@ -1,0 +1,190 @@
+/* General Styles */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.7) 100%), 
+                url('https://images.unsplash.com/photo-1559633951-b7e4aa9f0c4d') no-repeat center center fixed;
+    background-size: cover;
+    color: #f4f4f9;
+    height: 100%;
+  }
+  
+  body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+  }
+  
+  /* Home Container */
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 1.5s ease-out;
+  }
+  
+  /* Header */
+  .home-header {
+    background-color: #024eff;
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+    animation: slideDown 1.2s ease-out;
+  }
+  
+  .home-title {
+    font-size: 36px;
+    letter-spacing: 1.2px;
+    animation: zoomIn 1s ease-out;
+  }
+  
+  /* Main Section */
+  .home-main {
+    padding: 40px 20px;
+    text-align: center;
+    max-width: 1200px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  }
+  
+  .home-welcome {
+    margin-bottom: 40px;
+    animation: fadeInUp 1.5s ease-out;
+  }
+  
+  .welcome-title {
+    font-size: 28px;
+    color: #024eff;
+    margin-bottom: 15px;
+    animation: fadeInLeft 1.2s ease-out;
+  }
+  
+  .welcome-message {
+    font-size: 18px;
+    color: #666;
+    animation: fadeInRight 1.4s ease-out;
+  }
+  
+  /* Sections */
+  .home-sections {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+  
+  .home-section {
+    background-color: white;
+    padding: 30px;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 30%;
+    min-width: 250px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: fadeInUp 2s ease-out;
+  }
+  
+  .home-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+  
+  .section-title {
+    font-size: 24px;
+    color: #024eff;
+    margin-bottom: 15px;
+  }
+  
+  .section-description {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .home-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #024eff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s, transform 0.3s;
+  }
+  
+  .home-link:hover {
+    background-color: #42a5f5;
+    transform: translateY(-3px);
+  }
+  
+  /* Keyframe Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideDown {
+    from {
+      transform: translateY(-100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes zoomIn {
+    from {
+      transform: scale(0.8);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  @keyframes fadeInRight {
+    from {
+      opacity: 0;
+      transform: translateX(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
